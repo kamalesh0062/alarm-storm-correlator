@@ -1,0 +1,31 @@
+[theme]
+base = "dark"
+primaryColor = "#5b9bff"
+backgroundColor = "#0c1320"
+secondaryBackgroundColor = "#141d2e"
+textColor = "#e6ebf2"
+linkColor = "#8fbaff"
+borderColor = "#26334a"
+showWidgetBorder = true
+baseRadius = "0.55rem"
+buttonRadius = "0.5rem"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+baseFontSize = 15
+showSidebarBorder = true
+chartCategoricalColors = ["#3987e5", "#d95926", "#199e70", "#a77ce8"]
+
+[theme.sidebar]
+backgroundColor = "#0f1828"
+secondaryBackgroundColor = "#16213a"
+borderColor = "#26334a"
+
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
